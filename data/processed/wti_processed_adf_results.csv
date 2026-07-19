@@ -1,0 +1,4 @@
+series,adf_statistic,p_value,n_lags,n_obs,is_stationary_5pct
+price (level),-3.0893810003431286,0.027349088155107972,30,6879,True
+price (1st difference),-13.230671030402831,9.599228814728476e-25,29,6879,True
+log-returns,-20.347759138729746,0.0,20,6888,True
